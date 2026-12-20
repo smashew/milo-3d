@@ -1,0 +1,5 @@
+.tools/
+*.app/
+game/.godot/
+.DS_Store
+/build/

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<defs>
+<radialGradient id="space"><stop stop-color="#194784"/><stop offset="1" stop-color="#060e24"/></radialGradient>
+<linearGradient id="steel"><stop stop-color="#7dcee9"/><stop offset=".55" stop-color="#fcffff"/><stop offset="1" stop-color="#93aed6"/></linearGradient>
+</defs>
+<path fill="url(#space)" d="M0 0h1024v1024H0z"/>
+<circle cx="512" cy="508" r="348" stroke="#30e9fc" stroke-width="24" fill="none"/>
+<circle cx="512" cy="508" r="382" stroke="#087598" stroke-width="6" fill="none"/>
+<path fill="#ff7135" d="M403 664l109 297 109-297z"/>
+<path fill="#ffe7a3" d="M458 663l54 192 54-192z"/>
+<path fill="url(#steel)" d="M512 70L381 436 109 707v79l306-109 38 43h118l38-43 306 109v-79L643 436z"/>
+<path fill="#28446a" d="M512 270L439 509l73 99 73-99z"/>
+<path fill="#62edff" d="M512 306l-49 184 49 51 49-51z"/>
+<path fill="#ff6324" d="M140 714l250-222-14 101zM884 714L634 492l14 101z"/>
+</svg>
